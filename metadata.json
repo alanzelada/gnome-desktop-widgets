@@ -1,0 +1,11 @@
+{
+  "uuid": "mac-widgets@alanzelada",
+  "name": "Mac Widgets",
+  "description": "Widgets de escritorio estilo macOS: reloj, calendario, música, sistema y clima. Arrástralos para moverlos.",
+  "shell-version": [
+    "51"
+  ],
+  "version": 2,
+  "settings-schema": "org.gnome.shell.extensions.mac-widgets",
+  "url": "https://github.com/alanzelada/gnome-desktop-widgets"
+}

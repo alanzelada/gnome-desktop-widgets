@@ -1,0 +1,77 @@
+.mw-card {
+  background-color: rgba(30, 30, 32, 0.82);
+  border-radius: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.38);
+  color: #ffffff;
+  padding: 14px;
+  transition-duration: 150ms;
+}
+.mw-card:dragging {
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+.mw-small  { width: 142px; height: 142px; }
+.mw-medium { width: 328px; height: 142px; }
+
+/* Reloj */
+.mw-clock { padding: 6px; width: 158px; height: 158px; background-color: rgba(18, 18, 20, 0.88); }
+
+/* Calendario */
+.mw-cal-month { color: #ff453a; font-size: 11px; font-weight: 800; padding-bottom: 3px; padding-left: 2px; }
+.mw-cal-head  { color: rgba(255,255,255,0.45); font-size: 9.5px; font-weight: 700; }
+.mw-cal-day   { font-size: 10.5px; font-weight: 600; }
+.mw-cal-day, .mw-cal-head, .mw-cal-today { width: 18px; height: 17px; text-align: center; }
+.mw-cal-weekend { color: rgba(255,255,255,0.55); }
+.mw-cal-today { background-color: #ff453a; border-radius: 9px; font-weight: 800; color: #ffffff; font-size: 10.5px; }
+
+/* Música */
+.mw-art {
+  width: 142px; height: 142px;
+  border-radius: 14px;
+  background-color: rgba(255,255,255,0.08);
+  background-size: cover;
+}
+.mw-art-placeholder { color: rgba(255,255,255,0.45); }
+.mw-music-info { padding-left: 14px; }
+.mw-music-app    { color: rgba(255,255,255,0.5); font-size: 10.5px; font-weight: 700; }
+.mw-music-title  { font-size: 14.5px; font-weight: 800; padding-top: 2px; }
+.mw-music-artist { color: rgba(255,255,255,0.6); font-size: 12.5px; padding-top: 2px; }
+.mw-music-controls { spacing: 10px; }
+.mw-music-btn {
+  border-radius: 99px;
+  padding: 8px;
+  color: #ffffff;
+  background-color: rgba(255,255,255,0.0);
+}
+.mw-music-btn:hover  { background-color: rgba(255,255,255,0.12); }
+.mw-music-btn:active { background-color: rgba(255,255,255,0.2); }
+.mw-music-btn:insensitive { color: rgba(255,255,255,0.3); }
+.mw-music-play { background-color: rgba(255,255,255,0.14); }
+
+/* Sistema */
+.mw-sys-value   { font-size: 10.5px; font-weight: 800; }
+.mw-sys-caption { color: rgba(255,255,255,0.55); font-size: 9.5px; font-weight: 700; padding-top: 3px; }
+
+/* Clima */
+.mw-weather {
+  background-gradient-direction: vertical;
+  background-gradient-start: rgba(41, 120, 214, 0.92);
+  background-gradient-end: rgba(87, 160, 230, 0.92);
+}
+.mw-weather-night {
+  background-gradient-start: rgba(16, 24, 52, 0.92);
+  background-gradient-end: rgba(44, 58, 102, 0.92);
+}
+.mw-weather-city  { font-size: 13px; font-weight: 800; }
+.mw-weather-icon  { color: #ffffff; }
+.mw-weather-temp  { font-size: 40px; font-weight: 300; padding-top: 2px; }
+.mw-weather-desc  { font-size: 11px; font-weight: 700; }
+.mw-weather-range { font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.85); padding-top: 1px; }
+
+/* Celda de la grilla donde va a caer el widget al soltarlo */
+.mw-drop-target {
+  background-color: rgba(255, 255, 255, 0.10);
+  border: 2px dashed rgba(255, 255, 255, 0.45);
+  border-radius: 22px;
+}

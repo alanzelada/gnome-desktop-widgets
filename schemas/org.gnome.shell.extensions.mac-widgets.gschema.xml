@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.mac-widgets" path="/org/gnome/shell/extensions/mac-widgets/">
+    <key name="enabled-widgets" type="as">
+      <default>['clock', 'calendar', 'music', 'system', 'weather']</default>
+      <summary>Widgets visibles</summary>
+    </key>
+    <key name="weather-city" type="s">
+      <default>'Buenos Aires'</default>
+      <summary>Nombre de la ciudad del clima</summary>
+    </key>
+    <key name="weather-latitude" type="d">
+      <default>-34.6037</default>
+      <summary>Latitud de la ciudad del clima</summary>
+    </key>
+    <key name="weather-longitude" type="d">
+      <default>-58.3816</default>
+      <summary>Longitud de la ciudad del clima</summary>
+    </key>
+    <key name="weather-fahrenheit" type="b">
+      <default>false</default>
+      <summary>Mostrar la temperatura en °F</summary>
+    </key>
+    <key name="reset-positions" type="i">
+      <default>0</default>
+      <summary>Se incrementa para pedir que los widgets vuelvan a su posición por defecto</summary>
+    </key>
+  </schema>
+</schemalist>
